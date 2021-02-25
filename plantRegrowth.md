@@ -24,4 +24,4 @@ The only setting is **enable/disable**. You can toggle this and see more info [h
 
 # Screenshots
 
-![f](https://imgur.com/PjmRVdG)
+i cannot get screenshots to work in github wiki wtf
