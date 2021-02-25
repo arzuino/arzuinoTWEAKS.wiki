@@ -2,7 +2,7 @@
 
 Seeds and other plants can regrow when they despawn.
 
-![](https://i.imgur.com/8npoWIT.mp4)
+![](https://i.imgur.com/8npoWIT.gif)
 
 ## List of items that can seed
 
