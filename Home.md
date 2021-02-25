@@ -1,4 +1,4 @@
-[[assets/images/arzuinoTWEAKSwiki.png]]
+[[https://imgur.com/cUba0XP]]
 
 ## Wikis:
 
