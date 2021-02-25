@@ -1,4 +1,4 @@
-Welcome to the arzuinoTWEAKS wiki!
+![](https://imgur.com/a/6Durpa6)
 
 ## Wikis:
 
