@@ -23,7 +23,3 @@ Seeds and other plants can regrow when they despawn.
 # Settings
 
 The only setting is **enable/disable**. You can toggle this and see more info [here](https://github.com/arzuino/arzuinoTWEAKS/wiki/adminCP).
-
-# Screenshots
-
-i cannot get screenshots to work in github wiki wtf
