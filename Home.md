@@ -1,4 +1,4 @@
-![](assets/images/arzuinoTWEAKSwiki.png)
+[[assets/images/arzuinoTWEAKSwiki.png]]
 
 ## Wikis:
 
