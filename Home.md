@@ -1,4 +1,4 @@
-![](https://imgur.com/a/6Durpa6)
+![](assets/images/arzuinoTWEAKSwiki.png)
 
 ## Wikis:
 
