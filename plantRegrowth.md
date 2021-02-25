@@ -24,4 +24,4 @@ The only setting is **enable/disable**. You can toggle this and see more info [h
 
 # Screenshots
 
-![Crop Regrowing](assets/images/cropGrowing.gif)
+![Crop Regrowing](https://imgur.com/PjmRVdG)
