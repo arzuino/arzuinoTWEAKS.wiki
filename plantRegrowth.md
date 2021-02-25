@@ -2,6 +2,8 @@
 
 Seeds and other plants can regrow when they despawn.
 
+![](https://i.imgur.com/8npoWIT.mp4)
+
 ## List of items that can seed
 
 * Wheat Seeds
